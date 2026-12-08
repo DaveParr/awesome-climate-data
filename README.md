@@ -24,6 +24,7 @@ Before proposing changes, please read the `CONTRIBUTING.MD` to understand in mor
 * [AMEE (Avoidance of Mass Extinctions Engine) API](https://www.amee.com/api)
 * [UK Grid Carbon Intensity Forecast API](https://api.carbonintensity.org.uk/)
 * [Reservoirs.earth – global reservoir storage & transparency data](https://reservoirs.earth/)
+* [US Hard-Freeze Pipe Risk & FEMA Flood Claims Dataset (2,808 US Cities)](https://github.com/founden-bot/us-water-damage-freeze-data) - CC BY 4.0 dataset combining NOAA 1991-2020 climate normals, OpenFEMA NFIP flood claims, and US Census housing age (Zenodo DOI 10.5281/zenodo.24910436; interactive table at https://waterdamagerepair.now/frozen-pipes)
 
 ### Portal
 
